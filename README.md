@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/hero.png" alt="Mcorgi: herd your cores. A corgi whose ears are core meters." width="100%"></p>
 
 <p align="center">
-  <a href="https://github.com/asterysk/mcorgi/releases/latest"><img src="https://img.shields.io/github/v/release/asterysk/mcorgi?style=flat-square&color=FF9A2E&label=download" alt="Download the latest version"></a>
+  <a href="https://github.com/asterysk/mcorgi/raw/main/downloads/Mcorgi-0.2.0.zip"><img src="https://img.shields.io/badge/download-0.2.0-FF9A2E?style=flat-square" alt="Download the latest version"></a>
   <img src="https://img.shields.io/badge/macOS-13%2B-3DDC6B?style=flat-square" alt="macOS 13 or later">
   <img src="https://img.shields.io/badge/chip-M--series-D63CF0?style=flat-square" alt="M-series chip">
   <img src="https://img.shields.io/badge/status-early-14CFE0?style=flat-square" alt="Early version">
@@ -114,7 +114,7 @@ mcorgi://key?n=1                        press deck key 1 to 6
 
 ## Install
 
-1. Download the zip from the [latest release](https://github.com/asterysk/mcorgi/releases/latest) and unzip it.
+1. **[Download Mcorgi 0.2.0](https://github.com/asterysk/mcorgi/raw/main/downloads/Mcorgi-0.2.0.zip)** and unzip it. Older versions are in [downloads](downloads).
 2. Drag **Mcorgi** into **Applications** and open it. macOS says it can't check the app. Press **Done**.
 3. Open **System Settings > Privacy & Security**, scroll down and press **Open Anyway**.
 
