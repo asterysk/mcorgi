@@ -128,6 +128,7 @@ You only do this once per version. When notarising is in place, steps 2 and 3 be
 - **No network code.** Your data stays on your Mac.
 - **The helper is optional.** It's only for Low Power Mode and for moving macOS's own services, and asks for your password once.
 - **macOS picks the exact core.** No app can pin work to one core on these Macs, or force it onto the fast ones. Boost clears the way instead.
+- **Not every Mac reports everything.** On an M1 with macOS 26, power for the Neural Engine and memory isn't reported, so Mcorgi says "not reported" instead of guessing.
 - **Early days.** It has mostly run on an M1. If a reading shows "–" on your Mac, please [open an issue](https://github.com/asterysk/mcorgi/issues) with your chip name.
 
 ## What's next
