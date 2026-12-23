@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#33404F"/><stop offset="1" stop-color="#161C24"/></linearGradient>
+<rect x="100" y="100" width="824" height="824" rx="186" fill="url(#bg)"/><rect x="103" y="103" width="818" height="818" rx="183" fill="none" stroke="#fff" stroke-opacity=".14" stroke-width="6"/><g transform="translate(512 515) scale(.9) translate(-512 -512)">
+<defs>
+ <linearGradient id="fur" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFB257"/><stop offset="1" stop-color="#EE8425"/></linearGradient>
+ <linearGradient id="furD" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F59A3C"/><stop offset="1" stop-color="#D86E16"/></linearGradient>
+ <linearGradient id="white" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F1E9E0"/></linearGradient>
+ <clipPath id="earL"><path d="M286 452 C250 352 246 262 270 214 C322 236 386 306 420 392 Z"/></clipPath>
+ <clipPath id="earR"><path d="M738 452 C774 352 778 262 754 214 C702 236 638 306 604 392 Z"/></clipPath>
+</defs>
+<!-- ears -->
+<path d="M238 520 C190 370 186 210 236 138 C250 118 272 122 292 134 C382 190 452 290 480 400 Z" fill="url(#furD)"/>
+<path d="M786 520 C834 370 838 210 788 138 C774 118 752 122 732 134 C642 190 572 290 544 400 Z" fill="url(#furD)"/>
+<g clip-path="url(#earL)"><rect x="230" y="190" width="220" height="280" fill="#3A2A22"/>
+ <g fill="#FF9A2E"><rect x="262" y="262" width="34" height="210" rx="9"/><rect x="304" y="306" width="34" height="170" rx="9"/><rect x="346" y="346" width="34" height="130" rx="9"/><rect x="388" y="386" width="34" height="90" rx="9"/></g></g>
+<g clip-path="url(#earR)"><rect x="574" y="190" width="220" height="280" fill="#22332A"/>
+ <g fill="#3DDC6B"><rect x="728" y="262" width="34" height="210" rx="9"/><rect x="686" y="306" width="34" height="170" rx="9"/><rect x="644" y="346" width="34" height="130" rx="9"/><rect x="602" y="386" width="34" height="90" rx="9"/></g></g>
+<!-- collar: one tag light per core type -->
+<path d="M300 778 C400 850 624 850 724 778 L732 812 C624 892 400 892 292 812 Z" fill="#2F7FE0"/>
+<g stroke="#10151B" stroke-width="5"><rect x="372" y="830" width="58" height="58" rx="14" fill="#FF9A2E"/><rect x="446" y="842" width="58" height="58" rx="14" fill="#3DDC6B"/><rect x="520" y="842" width="58" height="58" rx="14" fill="#D63CF0"/><rect x="594" y="830" width="58" height="58" rx="14" fill="#14CFE0"/></g>
+<!-- head -->
+<path d="M512 330 C664 330 790 430 812 566 C832 690 742 806 512 806 C282 806 192 690 212 566 C234 430 360 330 512 330 Z" fill="url(#fur)"/>
+<!-- cheeks and blaze -->
+<path d="M512 806 C330 806 236 730 220 640 C290 660 360 640 404 590 C446 542 470 470 482 336 C492 332 532 332 542 336 C554 470 578 542 620 590 C664 640 734 660 804 640 C788 730 694 806 512 806 Z" fill="url(#white)"/>
+<!-- brows -->
+<ellipse cx="372" cy="462" rx="34" ry="17" fill="#FFD9A6" transform="rotate(-14 372 462)"/>
+<ellipse cx="652" cy="462" rx="34" ry="17" fill="#FFD9A6" transform="rotate(14 652 462)"/>
+<!-- eyes -->
+<g fill="#241A16"><ellipse cx="376" cy="548" rx="37" ry="42"/><ellipse cx="648" cy="548" rx="37" ry="42"/></g>
+<g fill="#fff"><circle cx="390" cy="532" r="13"/><circle cx="662" cy="532" r="13"/><circle cx="364" cy="564" r="6" opacity=".7"/><circle cx="636" cy="564" r="6" opacity=".7"/></g>
+<!-- tongue, mouth, nose -->
+<path d="M470 716 C470 716 512 730 554 716 L554 752 C554 806 470 806 470 752 Z" fill="#FF7C8E"/>
+<path d="M512 728 L512 770" stroke="#E25B70" stroke-width="7" stroke-linecap="round"/>
+<path d="M512 660 L512 700 M512 700 C492 736 436 736 420 700 M512 700 C532 736 588 736 604 700" fill="none" stroke="#241A16" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M512 674 C484 674 454 642 460 618 C466 598 558 598 564 618 C570 642 540 674 512 674 Z" fill="#241A16"/>
+<ellipse cx="496" cy="620" rx="17" ry="7" fill="#fff" opacity=".45"/>
+</g></svg>
