@@ -130,7 +130,7 @@ Needs a chip that reports its memory traffic. The M1 does.
 </tr>
 <tr>
 <td valign="top"><b>What just happened?</b> Load over 15 minutes, 3 hours or 24 hours, and which apps caused each spike.</td>
-<td valign="top"><b>What's inside?</b> Core designs, caches, speed steps, firmware and secure boot. It never shows serial numbers.</td>
+<td valign="top"><b>What's inside?</b> Core designs, caches, speed steps, firmware and secure boot, plus a check for macOS and firmware updates. It never shows serial numbers.</td>
 </tr>
 </table>
 
@@ -149,7 +149,7 @@ You only do this once per version. When notarising is in place, steps 2 and 3 be
 ## Good to know
 
 - **Nothing sticks.** Quit Mcorgi and every app is woken and moved back. If it ever crashes, it tidies up the next time it opens.
-- **No network code.** Your data stays on your Mac.
+- **Your data stays on your Mac.** Mcorgi sends nothing anywhere. If you press "Check now", macOS itself asks Apple about updates.
 - **The helper is optional.** It's only for Low Power Mode and for moving macOS's own services, and asks for your password once.
 - **macOS picks the exact core.** No app can pin work to one core on these Macs, or force it onto the fast ones. Boost clears the way instead.
 - **Early days.** It has mostly run on an M1. If a reading shows "–" on your Mac, please [open an issue](https://github.com/asterysk/mcorgi/issues) with your chip name.
