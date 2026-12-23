@@ -2,6 +2,11 @@
 
 Version numbers are `major.minor.patch`. While Mcorgi is on 0.x, a new feature raises the middle number and a fix raises the last one.
 
+## 0.3.1 (23 December 2026)
+
+**Fixed**
+- Light Neural Engine work was too faint to notice. The tiles and the menu bar graph now compare it with the most seen since Mcorgi opened.
+
 ## 0.3.0 (23 December 2026)
 
 **New**
