@@ -2,6 +2,13 @@
 
 Version numbers are `major.minor.patch`. While Mcorgi is on 0.x, a new feature raises the middle number and a fix raises the last one.
 
+## 0.4.0 (23 December 2026)
+
+**New**
+- **Traffic:** a live picture of the data moving between memory and each part of the chip, with totals in and out.
+- **Corgi moods:** loafing, alert, zoomies or panting, in the menu bar, the panel and the hover card. Switch it off in Settings.
+- One plain sentence at the top says how your Mac is doing.
+
 ## 0.3.1 (23 December 2026)
 
 **Fixed**

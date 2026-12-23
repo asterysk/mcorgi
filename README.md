@@ -47,6 +47,10 @@ The GPU and Neural Engine only report one total, so their tiles fill from the le
 
 <p align="center"><img src="assets/menubar.png" alt="Menu bar icon styles: 4 graphs, 4 bars, every core" width="100%"></p>
 
+The corgi's face changes with your Mac, so one glance tells you how it's doing. You can switch it off.
+
+<p align="center"><img src="assets/moods.png" alt="Four corgi moods: loafing, alert, zoomies, panting" width="100%"></p>
+
 Hover for a quick look. Click for everything. Right-click for shortcuts.
 
 ## Boost
@@ -97,6 +101,25 @@ mcorgi://stop                           stop the boost
 mcorgi://undo                           put everything back
 mcorgi://key?n=1                        press deck key 1 to 6
 ```
+
+## Traffic
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="assets/traffic.png" alt="Data moving between memory and each part of the chip"></td>
+<td width="50%" valign="top">
+
+**Watch data move through the chip.** Memory sits in the middle, and a line gets thicker as more data moves along it.
+
+- Every part of the chip, in and out
+- SSD saving and loading
+- How much data never had to leave the chip
+
+Needs a chip that reports its memory traffic. The M1 does.
+
+</td>
+</tr>
+</table>
 
 ## History and chip facts
 
