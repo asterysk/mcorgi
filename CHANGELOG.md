@@ -2,14 +2,18 @@
 
 Version numbers are `major.minor.patch`. While Mcorgi is on 0.x, a new feature raises the middle number and a fix raises the last one.
 
-## 0.2.1 (23 December 2026)
-
-**Fixed**
-- GPU speed was missing on the M1.
-- Neural Engine and memory showed 0 W on Macs that don't report them. They now say "not reported".
+## 0.3.0 (23 December 2026)
 
 **New**
+- Memory traffic: how much data is moving in and out of memory right now.
+- See when the video, camera, screen and SSD parts of the chip are moving data.
 - Chip & Firmware also shows the memory type and maker, GPU driver version, and whether other makers' kernel add-ons are allowed.
+
+**Fixed**
+- Neural Engine and memory power were always 0 W on an M1 with macOS 26. They now come from the chip's power manager.
+- GPU speed was missing on the M1.
+
+(0.2.1 was a test build and was never released.)
 
 ## 0.2.0 (23 December 2026)
 
