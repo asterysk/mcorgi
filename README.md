@@ -10,7 +10,7 @@
 **Mcorgi is a small menu bar app for M-series Macs.** It shows what every core is doing, which apps are keeping them busy, and lets you make room for the app you care about.
 
 > [!NOTE]
-> **Apple notarising is coming soon.** Until then macOS asks you to approve Mcorgi the first time you open it. [Here is how](#install).
+> **Notarised by Apple.** From 0.5.0, Mcorgi is signed and checked by Apple, so it opens like any other app. [Install it](#install).
 
 ## Why "Mcorgi"?
 
@@ -139,10 +139,10 @@ Needs a chip that reports its memory traffic. The M1 does.
 ## Install
 
 1. **[Download the latest version](https://github.com/asterysk/mcorgi/releases/latest)** (the Mcorgi zip under "Assets") and unzip it. Older versions are on the [releases page](https://github.com/asterysk/mcorgi/releases).
-2. Drag **Mcorgi** into **Applications** and open it. macOS says it can't check the app. Press **Done**.
-3. Open **System Settings > Privacy & Security**, scroll down and press **Open Anyway**.
+2. Drag **Mcorgi** into **Applications** and open it.
+3. macOS asks once if you want to open an app from the internet. Press **Open**.
 
-You only do this once per version. When notarising is in place, steps 2 and 3 become a double-click.
+Versions before 0.5.0 are not notarised.
 
 **Needs** an M-series Mac and macOS 13 or later. Intel Macs aren't supported.
 
@@ -156,7 +156,7 @@ You only do this once per version. When notarising is in place, steps 2 and 3 be
 
 ## What's next
 
-- [ ] Apple notarising
+- [x] Apple notarising
 - [ ] Driving a real six-key deck
 - [ ] Scenes: one key, several changes
 

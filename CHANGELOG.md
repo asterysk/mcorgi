@@ -5,6 +5,7 @@ Version numbers are `major.minor.patch`. While Mcorgi is on 0.x, a new feature r
 ## 0.5.0 (23 December 2026)
 
 **New**
+- **Signed and notarised by Apple.** No more "Open Anyway".
 - **Traffic:** a live picture of the data moving between memory and each part of the chip, with totals in and out.
 - **Corgi moods:** loafing, alert, zoomies or panting, in the menu bar, the panel and the hover card. Switch it off in Settings.
 - **Update check:** see if a macOS update is waiting. Mac firmware comes inside those.
